@@ -1,0 +1,171 @@
+/* ============ PAGE ============ */
+.generator-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* ============ CARD ============ */
+.generator-card {
+  width: 100%;
+  max-width: 720px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(18px);
+  padding: 32px;
+  border-radius: 20px;
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.15);
+}
+
+/* ============ HEADER ============ */
+.generator-card h2 {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  color: #475569;
+  margin-bottom: 26px;
+}
+
+/* ============ FIELD ============ */
+.field label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e293b;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* ============ RANGE SLIDER ============ */
+input[type="range"] {
+  width: 100%;
+  appearance: none;
+  height: 8px;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    #6366f1 0%,
+    #6366f1 var(--progress),
+    #e5e7eb var(--progress),
+    #e5e7eb 100%
+  );
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #6366f1;
+  border: 3px solid white;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.45);
+}
+
+/* ============ OPTIONS ============ */
+.options {
+  display: flex;
+  gap: 24px;
+  margin: 22px 0;
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  color: #334155;
+  cursor: pointer;
+}
+
+/* custom checkbox */
+.options input {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 6px;
+  border: 2px solid #c7d2fe;
+  display: grid;
+  place-content: center;
+  transition: all 0.2s ease;
+}
+
+.options input::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: white;
+  border-radius: 3px;
+  transform: scale(0);
+  transition: transform 0.2s ease;
+}
+
+.options input:checked {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  border-color: transparent;
+}
+
+.options input:checked::before {
+  transform: scale(1);
+}
+
+/* ============ OUTPUT ============ */
+.output-box {
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+  padding: 18px;
+  border-radius: 14px;
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 16px;
+  text-align: center;
+  margin: 22px 0;
+  word-break: break-all;
+}
+
+/* ============ BUTTONS ============ */
+.buttons {
+  display: flex;
+  gap: 16px;
+}
+
+button {
+  flex: 1;
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 22px rgba(99, 102, 241, 0.35);
+}
+
+button.copy {
+  background: linear-gradient(135deg, #16a34a, #22c55e);
+}
+
+button.copy:hover {
+  box-shadow: 0 12px 22px rgba(34, 197, 94, 0.35);
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 640px) {
+  .options,
+  .buttons {
+    flex-direction: column;
+  }
+}

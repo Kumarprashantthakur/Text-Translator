@@ -1,0 +1,144 @@
+/* ============ PAGE ============ */
+.about-page {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* ============ VIDEO ============ */
+.bg-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: translate(-50%, -50%);
+  z-index: -2;
+}
+
+/* ============ OVERLAY ============ */
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(2px);
+  z-index: -1;
+}
+
+/* ============ CARD ============ */
+.about-card {
+  width: 100%;
+  max-width: 840px;
+  padding: 36px;
+  border-radius: 22px;
+
+  /* 🔥 Glassmorphism */
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+  color: #ffffff;
+  animation: fadeIn 0.5s ease;
+}
+
+/* ============ HEADINGS ============ */
+.about-card h1 {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 6px;
+   color: #38bdf8;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 15px;
+  opacity: 0.85;
+  margin-bottom: 26px;
+  color: rgb(205, 191, 191);
+}
+
+/* ============ TEXT ============ */
+.about-text {
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.7;
+  opacity: 0.9;
+  margin-bottom: 32px;
+}
+
+/* ============ GRID ============ */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+}
+
+/* ============ SECTIONS ============ */
+.about-section {
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(12px);
+  padding: 22px;
+  border-radius: 16px;
+}
+
+.about-section h3 {
+  font-size: 17px;
+  margin-bottom: 14px;
+}
+
+.about-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.about-section li {
+  padding: 8px 0;
+  font-size: 14px;
+  opacity: 0.9;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.about-section li:last-child {
+  border-bottom: none;
+}
+
+/* ============ FOOTER ============ */
+.about-footer {
+  margin-top: 32px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+/* ============ ANIMATION ============ */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-card {
+    padding: 26px;
+  }
+}
